@@ -47,8 +47,6 @@ docs/PORTFOLIO_NOTES.md
 /build/
 /dist/
 
-# KnowledgeCompiler local operational state
-.knowledge-compiler/
 
 # Local environment variants; keep public templates available
 .env.*
